@@ -1,4 +1,4 @@
-`Set from reduce ...arr `
+`Set/from/reduce/...arr`
 
 # 1. find the duplicated parts from two arrays
 ```
