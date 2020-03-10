@@ -10,3 +10,4 @@
 * `Array.length` 本质上是 `MaxIndex + 1`, 可以手动修改
 * `Array.length = 0` is the best way to clear arrays
 
+![Array  Func cheatsheet](https://github.com/leoxiong7289/JS-notebook/blob/master/Screen%20Shot%202020-03-11%20at%2011.53.20.png)
