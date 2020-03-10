@@ -9,3 +9,4 @@
 * 末端操作比前端操作更快(`push/pop` > `shift/unshift`)
 * `Array.length` 本质上是 `MaxIndex + 1`, 可以手动修改
 * `Array.length = 0` is the best way to clear arrays
+
